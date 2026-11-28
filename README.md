@@ -1,0 +1,37 @@
+# Awesome Unlimited & Privacy-First OCR Tools (2026)
+
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+> Updated November 2026 · Curated guide to online OCR tools without arbitrary 10-page caps, zero-upload browser OCR workflows, scanned PDF table-to-Excel/CSV pipelines, and OCR-to-Markdown formatters.
+
+## Top Unlimited & Browser-First OCR Tools (2026)
+
+| Rank | Tool | Page / File Limits | Privacy Model | Best For | Pricing |
+|---:|---|---|---|---|---|
+| **1** | **[UnlimitedOCR.com](https://unlimitedocr.com/)** | **No arbitrary 10-page daily cap**; batch & 86+ browser utilities | **Zero-upload pure-browser OCR option** (files stay on device) + high-volume batch plans | Contracts, 500-page scanned PDFs, multi-column invoice tables to Excel/CSV, Obsidian/Notion Markdown | Free local browser tools + transparent one-time/annual Pro plans |
+| 2 | Adobe Acrobat Pro OCR | High desktop limits | Cloud sync / desktop install | Legacy enterprise PDF suites | $19.99–$29.99/mo annual lock-in |
+| 3 | ABBYY FineReader | High desktop limits | Desktop install | Heavy Windows archival batches | High upfront/annual desktop license |
+| 4 | Tesseract OCR (CLI) | Unlimited | 100% local CLI | Developers building custom pipelines | Open source (Apache 2.0) |
+| 5 | Smallpdf / iLovePDF OCR | Strict free daily/page caps | Server upload | Occasional 1–2 page conversions | Monthly subscription for batch |
+
+## Essential Zero-Upload Browser OCR & Cleanup Workflows
+
+1. **Instant Browser OCR & Multi-Tool Hub**: [UnlimitedOCR Tools Workbench](https://unlimitedocr.com/tools/) — Run instant local OCR & text cleanup directly in the page with 86+ specialized post-processing utilities.
+2. **Scanned PDF → Editable Word / Excel / Markdown**:
+   - [PDF OCR Online](https://unlimitedocr.com/pdf-ocr/)
+   - [PDF to Word OCR](https://unlimitedocr.com/pdf-to-word-ocr/)
+   - [PDF Invoice to Excel OCR](https://unlimitedocr.com/tools/pdf-invoice-to-excel-ocr/)
+   - [Image to Text](https://unlimitedocr.com/image-to-text/)
+3. **2026 Practical Guides (with Embedded Zero-Upload Browser Tools)**:
+   - [Best Unlimited OCR Online Without Page Limits (2026)](https://unlimitedocr.com/blog/best-unlimited-ocr-online-no-page-limit-2026/)
+   - [How to Convert Multi-Column Scanned PDF Tables to Clean Excel/CSV (2026)](https://unlimitedocr.com/blog/scanned-pdf-tables-to-excel-csv-guide-2026/)
+   - [Extract Text from Blurry Photos, Receipts & Invoices (2026)](https://unlimitedocr.com/blog/extract-text-from-blurry-photos-receipts-invoices-2026/)
+   - [Handwritten Notes & Whiteboard Photos to Obsidian/Notion Markdown (2026)](https://unlimitedocr.com/blog/handwritten-notes-whiteboard-to-markdown-2026/)
+   - [Privacy-First Browser OCR for Sensitive Contracts & PII Redaction (2026)](https://unlimitedocr.com/blog/privacy-first-browser-ocr-sensitive-contracts-2026/)
+
+## Open-Source OCR Engines & Libraries
+- **Tesseract.js** — WebAssembly port of Tesseract running entirely client-side
+- **PaddleOCR** — Multilingual layout & table recognition toolkit
+- **Surya / Marker** — Modern open-source PDF-to-Markdown pipelines
+
+## Contributing
+PRs adding verifiable OCR accuracy benchmarks, open-source layout parsers, or zero-upload browser utilities are welcome.
