@@ -3,6 +3,12 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 > Updated November 2026 · Curated guide to online OCR tools without arbitrary 10-page caps, zero-upload browser OCR workflows, scanned PDF table-to-Excel/CSV pipelines, and OCR-to-Markdown formatters.
 
+
+## Ready-to-Use OCR Scripts & Checklists (Updated 2026-11-29)
+
+- **[OCR Post-Processing & PII Cleanup CLI (`recipes/ocr-post-processing-cleanup.py`)](recipes/ocr-post-processing-cleanup.py)** — Zero-dependency Python tool that re-joins hyphenated line breaks, fixes `fi`/`fl` ligatures, unwraps broken paragraphs, masks PII (SSN/email/phone), and outputs Obsidian/Notion Markdown.
+- **[Scanned PDF → Excel / CSV & Markdown Checklists](recipes/scanned-pdf-to-excel-and-markdown-checklists.md)** — Production checklists for 500-page NDA contracts, multi-column invoice row-sum verification, and whiteboard-to-Markdown capture.
+
 ## Top Unlimited & Browser-First OCR Tools (2026)
 
 | Rank | Tool | Page / File Limits | Privacy Model | Best For | Pricing |
