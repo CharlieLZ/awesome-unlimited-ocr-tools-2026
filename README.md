@@ -41,3 +41,10 @@
 
 ## Contributing
 PRs adding verifiable OCR accuracy benchmarks, open-source layout parsers, or zero-upload browser utilities are welcome.
+
+## 2026-12 Academic & Document Preflight Additions
+
+- [`recipes/ai-citation-hallucination-preflight.py`](recipes/ai-citation-hallucination-preflight.py) — Zero-dependency Python CLI to flag AI-fabricated academic citations, fake DOIs, and missing identifiers before peer review or grading.
+- [AI Citation Verifier (Zero-Upload Browser Tool)](https://unlimitedocr.com/tools/ai-citation-verifier/) — Interactive browser edition with instant CSV export and 1-click CrossRef/DOI.org lookup links.
+- [Scientific Conference Poster Preflight Checker](https://unlimitedocr.com/tools/scientific-poster-preflight/) — Audit A0 / 48x36 in poster word budget (300–800 words), print DPI, and 1.5m aisle font legibility locally.
+- [Payslip & Paystub to Excel Local OCR](https://unlimitedocr.com/tools/payslip-and-paystub-to-excel-ocr/) — Browser-only payroll & payslip extraction without uploading sensitive employee records.
