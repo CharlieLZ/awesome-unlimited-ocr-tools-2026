@@ -48,3 +48,8 @@ PRs adding verifiable OCR accuracy benchmarks, open-source layout parsers, or ze
 - [AI Citation Verifier (Zero-Upload Browser Tool)](https://unlimitedocr.com/tools/ai-citation-verifier/) — Interactive browser edition with instant CSV export and 1-click CrossRef/DOI.org lookup links.
 - [Scientific Conference Poster Preflight Checker](https://unlimitedocr.com/tools/scientific-poster-preflight/) — Audit A0 / 48x36 in poster word budget (300–800 words), print DPI, and 1.5m aisle font legibility locally.
 - [Payslip & Paystub to Excel Local OCR](https://unlimitedocr.com/tools/payslip-and-paystub-to-excel-ocr/) — Browser-only payroll & payslip extraction without uploading sensitive employee records.
+
+## 2026-12-14 Week-50 Accounting & Reconciliation CLI
+
+- [`recipes/qbo-xero-bank-tieout-audit.py`](recipes/qbo-xero-bank-tieout-audit.py) — Exact-cent Decimal auditor for OCR bank statement CSVs before QuickBooks / Xero import (flags `Opening + Credits - Debits != Closing`, OCR digit confusions, and duplicate rows).
+- [UnlimitedOCR Zero-Upload Bank & Invoice Workspace](https://unlimitedocr.com/) — Local browser OCR with built-in math tie-out verification.
